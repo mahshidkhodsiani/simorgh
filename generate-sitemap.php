@@ -10,29 +10,44 @@ $urls = [];
 // ==========================================
 // اولویت ۱: صفحه اصلی
 // ==========================================
+// صفحه اصلی
 $urls[] = [
     'loc' => $baseUrl . '/',
-    'lastmod' => date('c'),
-    'changefreq' => 'daily',
+    'changefreq' => 'weekly',
     'priority' => '1.0'
 ];
 
 // ==========================================
 // اولویت ۲: بخش رادیو (اصلی)
-// ==========================================
+// صفحه اصلی رادیو سیمرغ
 $urls[] = [
-    'loc' => $baseUrl . '/radios/',
-    'lastmod' => date('c'),
-    'changefreq' => 'daily',
+    'loc' => $baseUrl . '/radios',
+    'changefreq' => 'weekly',
     'priority' => '0.95'
 ];
+
 
 // ==========================================
 // اولویت ۳: سه رادیوی اصلی
 // ==========================================
-$urls[] = ['loc' => $baseUrl . '/radios/radio_simorgh.php', 'lastmod' => date('c'), 'changefreq' => 'weekly', 'priority' => '0.9'];
-$urls[] = ['loc' => $baseUrl . '/radios/tehran.php',        'lastmod' => date('c'), 'changefreq' => 'weekly', 'priority' => '0.9'];
-$urls[] = ['loc' => $baseUrl . '/radios/cafe_meh.php',      'lastmod' => date('c'), 'changefreq' => 'weekly', 'priority' => '0.9'];
+$urls[] = [
+    'loc' => $baseUrl . '/radios/radio_simorgh.php',
+    'changefreq' => 'weekly',
+    'priority' => '0.9'
+];
+
+$urls[] = [
+    'loc' => $baseUrl . '/radios/tehran1.php',
+    'changefreq' => 'weekly',
+    'priority' => '0.9'
+];
+
+$urls[] = [
+    'loc' => $baseUrl . '/radios/cafe_meh.php',
+    'changefreq' => 'weekly',
+    'priority' => '0.9'
+];
+
 
 // ==========================================
 // اولویت ۴: بخش پکیج‌ها (اصلی)
@@ -89,7 +104,7 @@ if ($articlesResult && $articlesResult->num_rows > 0) {
 
         $urls[] = [
             'loc' => $url,
-            'lastmod' => $date ? date('c', strtotime($date)) : date('c'),
+            'lastmod' => !empty($date) ? date('c', strtotime($date)) : null,
             'changefreq' => 'weekly',
             'priority' => '0.7'
         ];
@@ -107,7 +122,6 @@ if ($coursesResult && $coursesResult->num_rows > 0) {
         $slug = rawurlencode($row['slug']);
         $urls[] = [
             'loc' => $baseUrl . '/courses/course.php?slug=' . $slug,
-            'lastmod' => date('c'),
             'changefreq' => 'weekly',
             'priority' => '0.8'
         ];

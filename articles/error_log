@@ -935,3 +935,159 @@ Stack trace:
 [22-Nov-2026 10:00:56 Asia/Tehran] PHP Warning:  Undefined array key "description" in /home3/vuqgpgoc/public_html/articles/index.php on line 126
 [22-Nov-2026 10:00:56 Asia/Tehran] PHP Warning:  Undefined array key "description" in /home3/vuqgpgoc/public_html/articles/index.php on line 126
 [22-Nov-2026 10:00:56 Asia/Tehran] PHP Warning:  Undefined array key "description" in /home3/vuqgpgoc/public_html/articles/index.php on line 126
+[22-Nov-2026 14:41:06 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[22-Nov-2026 14:41:06 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[22-Nov-2026 16:42:17 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[22-Nov-2026 16:42:17 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[22-Nov-2026 22:10:06 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[22-Nov-2026 22:10:06 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[22-Nov-2026 22:13:51 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[22-Nov-2026 22:13:51 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[22-Nov-2026 22:25:10 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[22-Nov-2026 22:25:10 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[22-Nov-2026 22:29:23 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[22-Nov-2026 22:29:23 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[23-Nov-2026 16:48:36 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[23-Nov-2026 16:48:36 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[23-Nov-2026 16:48:36 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[23-Nov-2026 16:48:36 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[23-Nov-2026 16:48:43 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[23-Nov-2026 16:48:43 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[23-Nov-2026 16:48:45 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[23-Nov-2026 16:48:45 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[23-Nov-2026 16:48:48 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[23-Nov-2026 16:48:48 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 00:02:21 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 00:02:21 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 00:02:25 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 00:02:25 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 00:02:33 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:02:33 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:02:34 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 00:02:34 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 00:02:51 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 00:02:51 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 00:02:58 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:02:58 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:16:29 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 00:16:29 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 00:16:30 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 00:16:30 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 00:16:30 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:16:30 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 00:16:40 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 00:16:40 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 00:16:57 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 00:16:57 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 04:28:19 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 04:28:19 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 04:37:46 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 04:37:46 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 06:49:25 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 06:49:25 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 07:48:49 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 07:48:49 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 08:37:23 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 08:37:23 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 13:47:58 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 13:47:58 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 15:24:40 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 15:24:40 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 15:29:49 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 15:29:49 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 18:18:42 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[24-Nov-2026 18:18:43 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 18:18:43 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 22:46:13 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 22:46:13 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[24-Nov-2026 22:46:23 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[24-Nov-2026 22:46:23 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 00:04:53 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 00:04:53 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 01:08:26 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 01:08:26 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 03:08:00 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 03:08:00 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 03:08:01 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 03:08:02 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[25-Nov-2026 03:08:02 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[25-Nov-2026 05:09:00 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 05:09:00 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 07:39:06 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 07:39:06 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 10:51:51 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 10:51:51 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 11:37:07 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 11:37:07 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 12:30:00 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 12:30:00 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 14:46:00 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 14:46:00 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 15:23:13 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 15:23:13 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[25-Nov-2026 15:34:22 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 15:34:22 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[25-Nov-2026 17:08:34 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[25-Nov-2026 17:08:34 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[25-Nov-2026 18:45:19 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 18:45:19 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 19:34:26 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 19:34:26 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[25-Nov-2026 20:15:42 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 20:15:42 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[25-Nov-2026 21:02:13 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[25-Nov-2026 21:02:13 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 03:15:30 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 03:15:30 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 03:15:31 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[26-Nov-2026 03:15:31 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[26-Nov-2026 03:15:32 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[26-Nov-2026 03:15:32 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[26-Nov-2026 03:15:33 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[26-Nov-2026 03:15:33 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[26-Nov-2026 03:15:34 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[26-Nov-2026 03:15:34 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[26-Nov-2026 07:36:46 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[26-Nov-2026 07:36:46 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[26-Nov-2026 07:48:50 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 07:48:50 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 08:27:12 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[26-Nov-2026 08:27:12 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[26-Nov-2026 11:49:18 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 11:49:18 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[26-Nov-2026 16:37:37 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[26-Nov-2026 16:37:37 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[27-Nov-2026 04:59:53 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[27-Nov-2026 04:59:53 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[27-Nov-2026 05:00:04 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[27-Nov-2026 05:00:04 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[27-Nov-2026 05:00:26 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[27-Nov-2026 05:00:26 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[27-Nov-2026 06:31:47 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[27-Nov-2026 06:31:47 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[28-Nov-2026 10:28:55 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[28-Nov-2026 10:28:55 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[28-Nov-2026 10:30:14 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[28-Nov-2026 10:30:14 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/chromakey.php on line 34
+[28-Nov-2026 10:30:49 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[28-Nov-2026 10:30:49 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/cinema.php on line 33
+[28-Nov-2026 11:00:55 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[28-Nov-2026 11:00:55 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[29-Nov-2026 04:25:03 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[29-Nov-2026 04:25:03 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/order_ads.php on line 67
+[29-Nov-2026 04:25:13 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[29-Nov-2026 04:25:13 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/motion_graphics.php on line 32
+[29-Nov-2026 04:25:27 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32
+[29-Nov-2026 04:25:27 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/articles/teaser.php on line 32

@@ -1,6 +1,5 @@
 User-agent: *
 Disallow: /admin/
 Disallow: /API/
-Allow: /
 
-Sitemap: https://yoursite.com/sitemap.xml
+Sitemap: https://simorghtv.com/sitemap.xml

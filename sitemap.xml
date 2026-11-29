@@ -2,37 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://simorghtv.com/</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://simorghtv.com/radios/</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://simorghtv.com/radios</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/radios/radio_simorgh.php</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://simorghtv.com/radios/tehran.php</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <loc>https://simorghtv.com/radios/tehran1.php</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/radios/cafe_meh.php</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/packages/</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:39+03:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -62,7 +57,7 @@
   </url>
   <url>
     <loc>https://simorghtv.com/articles/</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:40+03:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -122,19 +117,19 @@
   </url>
   <url>
     <loc>https://simorghtv.com/articles/article.php?slug=%DA%A9%D8%A7%D9%81%D9%87%20%D9%85%D9%87%20%D8%A2%D9%84%D9%88%D8%AF</loc>
-    <lastmod>2025-12-11T10:56:30+03:30</lastmod>
+    <lastmod>2026-10-30T19:41:31+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/articles/article.php?slug=%D8%AC%D9%85%D8%B9%D9%87%20%D9%87%D8%A7%DB%8C%20%D8%B3%DB%8C%D9%85%D8%B1%D8%BA%DB%8C</loc>
-    <lastmod>2026-05-30T16:59:28+03:30</lastmod>
+    <lastmod>2026-10-30T19:42:12+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/articles/article.php?slug=%D8%B4%D8%A8%D9%87%D8%A7%DB%8C%20%D8%AA%D9%87%D8%B1%D8%A7%D9%86</loc>
-    <lastmod>2026-05-30T16:50:32+03:30</lastmod>
+    <lastmod>2026-10-30T19:40:18+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -145,74 +140,72 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://simorghtv.com/articles/article.php?slug=%DB%B1%DB%B0%20%D9%81%DB%8C%D9%84%D9%85%20%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1%20%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%20%D8%B3%DB%8C%D9%86%D9%85%D8%A7%20%DA%A9%D9%87%20%D8%A8%D8%A7%DB%8C%D8%AF%20%D8%A8%D8%A8%DB%8C%D9%86%DB%8C%D8%AF%D8%9B%20%D8%B4%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%DB%8C%20%DA%A9%D9%87%20%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D9%81%DB%8C%D9%84%D9%85%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C%20%D8%B1%D8%A7%20%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%20%D8%AF%D8%A7%D8%AF%D9%86%D8%AF</loc>
+    <lastmod>2026-11-22T10:35:02+03:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D8%AF%D9%88%D8%A8%D9%84%D9%87%20%D9%81%DB%8C%D9%84%D9%85</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%DA%AF%D8%B1%DB%8C%D9%85%20%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C%DB%8C%20</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D9%85%D9%88%D8%B4%D9%86%20%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D8%AA%D8%AF%D9%88%DB%8C%D9%86%20%D9%81%DB%8C%D9%84%D9%85</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%DA%AF%D9%88%DB%8C%D9%86%D8%AF%DA%AF%DB%8C%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1%DB%8C%20%D8%A8%D8%B2%D8%B1%DA%AF%D8%B3%D8%A7%D9%84</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D8%A7%D9%86%DB%8C%D9%85%DB%8C%D8%B4%D9%86%20%D8%B3%D8%A7%D8%B2%DB%8C</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/courses/course.php?slug=%D8%AF%D9%88%D8%B1%D9%87%20%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2%DB%8C</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/articles/about</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:40+03:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/articles/speakers_archive</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:40+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/portofilo/pictures</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:40+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://simorghtv.com/portofilo/videos</loc>
-    <lastmod>2026-09-21T12:07:26+03:30</lastmod>
+    <lastmod>2026-11-29T10:11:40+03:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -49,3 +49,9 @@ Stack trace:
 [17-Nov-2026 18:37:59 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
 [19-Nov-2026 07:26:30 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
 [19-Nov-2026 07:26:30 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[22-Nov-2026 22:17:36 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[22-Nov-2026 22:17:36 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[23-Nov-2026 19:09:49 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[23-Nov-2026 19:09:49 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[24-Nov-2026 15:29:43 Asia/Tehran] PHP Warning:  Undefined variable $row in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
+[24-Nov-2026 15:29:43 Asia/Tehran] PHP Warning:  Trying to access array offset on value of type null in /home3/vuqgpgoc/public_html/packages/motion_graphics.php on line 30
